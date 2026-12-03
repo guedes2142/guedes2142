@@ -1,67 +1,57 @@
-<h3 align="center">Backend developer</h3>
-<h4 align="center">A passionate Backtend developer from Brazil</h4>
-<h6 align="center">OBS: This is a Portuguese profile and most of my projects are in Portuguese </h6>
-<h2 align="center"><u>Detalhes pessoais</u></h2>
-<h4 align="center"><u>Personal Details</u></h4>
+# Rafael Guedes
 
-<p align="center">
+### Profissional de Usinagem | Estudante de Desenvolvimento de Sistemas
 
+Profissional com experiência na área de usinagem mecânica, atuando como fresador e torneiro mecânico. Atualmente, estou direcionando minha carreira para Tecnologia da Informação, por meio do curso Técnico em Desenvolvimento de Sistemas pelo SENAC.
 
-Olá, meu nome é Rafael Guedes. Iniciei meus estudos em programação há algum tempo e desde então tenho sido apaixonado por aprender continuamente e expandir meu conhecimento. Meu foco principal tem sido Python e o framework Django, enquanto estou atualmente concentrado no desenvolvimento de backend. Além disso, possuo conhecimentos básicos em HTML, CSS.
+Tenho experiência prévia com programação e desenvolvimento de projetos utilizando Python, Django, JavaScript e Node.js. Atualmente, estou retomando meus estudos e revisando esses conhecimentos, com foco em desenvolvimento Backend.
 
-Minha paixão pela programação surgiu quando percebi o potencial de simplificar tarefas e resolver problemas. Com esse objetivo em mente, estou dedicado a aprimorar minhas habilidades e me especializar na área.
+Meu objetivo é unir minha experiência profissional, capacidade de resolução de problemas e conhecimentos em desenvolvimento de sistemas para construir uma carreira na área de tecnologia.
 
-Além da programação, tenho diversos hobbies, como ouvir música, jogar jogos multiplayer, desenhar e viajar. Sou entusiasta de esportes radicais e tenho uma paixão pelo mar e pelo mergulho. Tenho grandes aspirações e sonho em fazer a diferença, e espero que meus conhecimentos em programação possam me auxiliar a alcançar meus objetivos.
+---
 
-Se você tiver alguma dúvida sobre Python ou quiser discutir programação de forma geral, sinta-se à vontade para me perguntar. Estou sempre disposto a ajudar e compartilhar conhecimentos e aprender!.
+## Projetos
 
-- 🌱 Atualmente aprendendo **Java**
-- 🌱 Ainda quero aprender C#,
-- 👯 Procuro coloborar com projetos em  **Python/Java **
-________________________________________________________________________________________________________________________________
-</p>
+### Projetos desenvolvidos
 
-<p align="center">
-<h2 align="center"><u>Alguns trabalhos</u></h2>
+| Projeto | Descrição | Tecnologia |
+|---|---|---|
+| [Solução Serviços Elétricos](http://solucaoeletrica.live/) | Website desenvolvido para um cliente. | Django |
+| [FinAPI](https://github.com/guedes2142/API---FinAPI) | API com funcionalidades de gerenciamento de contas financeiras. | Node.js |
+| [YouDown](https://github.com/guedes2142/YouDown) | Aplicação de terminal para download de vídeos. | Python |
+| [Deploy Django](https://github.com/guedes2142/Deploy-App-Django-com-Nginx-e-Gunicorn) | Configuração de implantação de aplicação Django utilizando Nginx e Gunicorn. | Django |
 
-   | Nome                  | Descrição                                            |
-   | ----------------------|------------------------------------------------------- |
-   | _[YouDown](https://github.com/guedes2142/YouDown)_| Baixe videos do youtube |
-   | _[Solução Serviços Elétricos](http://solucaoeletrica.live/)_|Site criado em django para cliente|
-   | _[Como fazer Deploy de uma aplicação Django]( https://github.com/guedes2142/Deploy-App-Django-com-Nginx-e-Gunicorn)_|Nginx Gunicorn Django|
+---
 
-   -----------
-   <h2 align="center"><u>Repositório de exercicios</u></h2>
-   
-   | Nome                  | Descrição                                            |
-   | ----------------------|------------------------------------------------------- |
-   | _[API - Financeira](https://github.com/guedes2142/API---FinAPI)_|Node.js|
+## Tecnologias estudadas
 
-  
-   
+**Linguagens e desenvolvimento**
+- Python
+- JavaScript
+- Java
 
-</p>
+**Frameworks e ferramentas**
+- Django
+- Node.js
+- Git
+- GitHub
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=guedes2142&theme=dark&border_radius=5&locale=pt_BR&date_format=j%2Fn%5B%2FY%5D&mode=weekly&type=png)](https://git.io/streak-stats)
+---
 
-![](https://komarev.com/ghpvc/?username=your-github-guedes2142)
+## Formação
 
-<h5 align="center">Linguagem e ferramentas que uso atualmente ou sei ao menos o básico:</h5>
+**Técnico em Desenvolvimento de Sistemas — SENAC**
 
-<div align="center">
-   <a href="https://imgbb.com/"><img width="250" height="240" src="https://i.ibb.co/Zfjw9RL/giphy.webp" alt="giphy" border="0">
-   <a href="https://imgbb.com/"><img width="100" height="100" src="https://i.ibb.co/48cxmPk/python.png" alt="python" border="0"></a>
-   <a href="https://imgbb.com/"><img width="100" height="100" src="https://i.ibb.co/5LZ279F/django.png" alt="django" border="0"></a>
-   <a href="https://imgbb.com/"><img width="100" height="100" src="https://i.ibb.co/3N1zLBM/typescript.png" alt="typescript" border="0"></a> 
-   <a href="https://imgbb.com/"><img width="100" height="100" src="https://i.ibb.co/nj6wDbg/node-js.png" alt="node-js" border="0"></a> 
+Em andamento.
 
-  <a href="https://imgbb.com/"><img width="100" height="100" src="https://i.ibb.co/vQBDL4K/csharp.png" alt="csharp" border="0"></a>
-</div>
-<p align="center">
-  <a href="https://codetime.dev">
-    <img alt="Custom badge" src="https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fapi.codetime.dev%2Fshield%3Fid%3D17711%26project%3D%26in%3D0">
-  </a>
-</p>
-<p align="center">
-  <img width=600 heigth=300 src="https://files.realpython.com/media/Deploy-a-Django-App-With-Nginx--Gunicorn--HTTPS_Watermarked.c5bb50229430.jpg">
-</p>
+---
+
+## Objetivo profissional
+
+Desenvolvimento Backend | Desenvolvimento de Sistemas | Tecnologia da Informação
+
+---
+
+## Contato
+
+[GitHub](https://github.com/guedes2142)
